@@ -1,0 +1,46 @@
+{
+  "default": {
+    "inputPerMillion": 3.0,
+    "outputPerMillion": 15.0,
+    "cacheReadPerMillion": 0.3,
+    "cacheWritePerMillion": 3.75
+  },
+  "models": {
+    "claude-sonnet": {
+      "inputPerMillion": 3.0,
+      "outputPerMillion": 15.0,
+      "cacheReadPerMillion": 0.3,
+      "cacheWritePerMillion": 3.75
+    },
+    "claude-opus": {
+      "inputPerMillion": 15.0,
+      "outputPerMillion": 75.0,
+      "cacheReadPerMillion": 1.5,
+      "cacheWritePerMillion": 18.75
+    },
+    "gpt-5": {
+      "inputPerMillion": 2.5,
+      "outputPerMillion": 10.0,
+      "cacheReadPerMillion": 0.25,
+      "cacheWritePerMillion": 2.5
+    },
+    "gpt-4": {
+      "inputPerMillion": 2.5,
+      "outputPerMillion": 10.0,
+      "cacheReadPerMillion": 0.25,
+      "cacheWritePerMillion": 2.5
+    },
+    "composer": {
+      "inputPerMillion": 1.25,
+      "outputPerMillion": 10.0,
+      "cacheReadPerMillion": 0.125,
+      "cacheWritePerMillion": 1.25
+    },
+    "gemini": {
+      "inputPerMillion": 1.25,
+      "outputPerMillion": 5.0,
+      "cacheReadPerMillion": 0.125,
+      "cacheWritePerMillion": 1.25
+    }
+  }
+}

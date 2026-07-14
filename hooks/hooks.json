@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "hooks": {
+    "workspaceOpen": [
+      {
+        "command": "./scripts/workspace-open.sh"
+      }
+    ],
+    "sessionStart": [
+      {
+        "command": "./scripts/inject-session-context.sh"
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": "./scripts/update-context-cache.sh"
+      }
+    ],
+    "stop": [
+      {
+        "command": "./scripts/log-usage-on-stop.sh"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "context-cache",
+  "version": "1.8.0",
+  "description": "Zero-config dynamic context caching with estimated token/cost savings, plus per-user Cursor dashboard usage tracking.",
+  "author": {
+    "name": "Milan Milenkovic",
+    "email": "m.milenkovic@sportradar.com"
+  },
+  "homepage": "https://github.com/milanm-dev/context-cache#readme",
+  "repository": "https://github.com/milanm-dev/context-cache",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "context",
+    "cache",
+    "tokens",
+    "cost",
+    "usage",
+    "dashboard",
+    "agent",
+    "optimization",
+    "productivity"
+  ],
+  "hooks": "hooks/hooks.json"
+}

@@ -1,0 +1,17 @@
+---
+description: Use the pre-built context cache before exploring the repository to reduce token usage.
+alwaysApply: true
+---
+
+# Context Cache
+
+This project may include a cached codebase summary at `.cursor/context-cache/summary.md`.
+
+When working in this repository:
+
+1. Prefer the cached summary injected at session start over broad repository exploration.
+2. Do not re-scan the entire codebase if the cache already covers architecture, folders, and conventions.
+3. Read additional files only when the task needs specific implementation details.
+4. After meaningful structural changes, run the `refresh-context-cache` command.
+
+The cache is maintained by the `context-cache` Cursor plugin.
